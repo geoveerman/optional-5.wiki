@@ -1,0 +1,2 @@
+Welcome to the optional-5 wiki!
+I was or am exploring the notion that space travel to a millennium of outer proportion could become a reality in the near future.Invalidating the thought that this would be very point expensive,it would be ludricous to find NOSTRADAMUS a point. A point very exhiralating!
